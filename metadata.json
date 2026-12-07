@@ -1,0 +1,6 @@
+{
+  "name": "SafariSprouts",
+  "description": "Sunny Jungle Safari educational games for Class 1 and Class 2 kids covering math, phonics, sight words, and sentence building.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
